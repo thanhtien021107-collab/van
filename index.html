@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Nguyễn Thị Thảo Vân - 12D5</title>
+    <style>
+        /* PHẦN CÀI ĐẶT CHUNG */
+        body { 
+            background: #800000; 
+            font-family: Arial, sans-serif; 
+            margin: 0; padding: 20px; 
+            display: flex; justify-content: center;
+        }
+        .bao-tuong {
+            max-width: 1100px; width: 100%;
+            background: #fffaf0; 
+            border: 10px double #b71c1c; 
+            padding: 20px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.5);
+            box-sizing: border-box;
+        }
+
+        /* TIÊU ĐỀ */
+        header { text-align: center; border-bottom: 2px solid #b71c1c; margin-bottom: 20px; }
+        h1 { color: #b71c1c; margin: 0; font-size: 35px; }
+
+        /* CHIA 3 CỘT */
+        .grid-3 {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+        .box {
+            flex: 1; /* Chia đều 3 cột */
+            background: white;
+            border: 1px solid #b71c1c;
+            padding: 15px;
+            border-radius: 5px;
+        }
+        h3 { color: #b71c1c; border-bottom: 1px solid #ffb300; margin-top: 0; font-size: 18px; text-align: center; }
+
+        /* NỘI DUNG THƠ */
+        .tho { font-style: italic; text-align: center; line-height: 1.8; color: #b71c1c; font-size: 18px; }
+
+        /* NỘI DUNG SỞ THÍCH */
+        ul { padding-left: 20px; line-height: 1.6; font-size: 14px; }
+
+        /* THỜI KHÓA BIỂU */
+        table { width: 100%; border-collapse: collapse; margin-top: 10px; background: white; }
+        th, td { border: 1px solid #b71c1c; padding: 10px; text-align: center; font-size: 13px; }
+        th { background: #ffebd7; }
+        .ra-choi { background: #fff9c4; font-weight: bold; }
+
+        /* FORM */
+        input, textarea, button { width: 100%; margin-top: 10px; padding: 8px; box-sizing: border-box; }
+        button { background: #b71c1c; color: white; border: none; font-weight: bold; cursor: pointer; }
+    </style>
+</head>
+<body>
+
+<div class="bao-tuong">
+   <header class="header-tet">
+    <div class="header-top">
+        <span class="emoji-luck">🧧</span>
+        <h1 class="my-name">NGUYỄN THỊ THẢO VÂN - 12D5</h1>
+        <span class="emoji-luck">🧧</span>
+    </div>
+    <div class="header-bottom">
+        <span class="flower">🌸</span>
+        <p class="slogan">XUÂN BÍNH NGỌ — VẠN SỰ NHƯ Ý</p>
+        <span class="flower">🌸</span>
+    </div>
+</header>
+    <div class="grid-3">
+        <div class="box">
+                <h3>🖋️ Xuân Sum Vầy</h3>
+            <div class="tho">
+                Xuân về rộn rã khắp muôn nơi<br>
+                Phúc lộc an khang đến mọi nơi<br>
+                Tân niên vạn sự đều như ý<br>
+                Hạnh phúc sum vầy rạng nụ cười.
+            </div>
+        </div>
+            <div class="box">
+    <h3>🌸 Sở Thích Ngày Tết</h3>
+    <ul class="list-trang-tri">
+        <li><span>🏮</span> Đi chợ Tết, mua hoa</li>
+        <li><span>🍃</span> Gói bánh chưng, bánh tét</li>
+        <li><span>🧧</span> Chúc Tết họ hàng, người thân</li>
+        <li><span>💰</span> Nhận lì xì đầu năm</li>
+        <li><span>🙏</span> Đi lễ chùa cầu bình an</li>
+        <li><span>🎆</span> Xem pháo hoa đêm giao thừa</li>
+        <li><span>📸</span> Du xuân, chụp ảnh đầu năm</li>
+    </ul>
+</div>
+
+        <div class="box">
+            <h3>🧧 Gửi Lời Chúc</h3>
+            <form onsubmit="guiLoiChuc(event)">
+                <input type="text" id="ten" placeholder="Họ và tên của bạn..." required>
+                <textarea id="noidung" rows="3" placeholder="Lời chúc Tết..." required></textarea>
+                <button type="submit">GỬI</button>
+            </form>
+        </div>
+    </div>
+    <div class="box">
+        <h3>📅 THỜI KHÓA BIỂU 12D5</h3>
+        <div style="overflow-x: auto;">
+            <table>
+                <tr>
+                    <th>Tiết</th><th>Thứ 2</th><th>Thứ 3</th><th>Thứ 4</th><th>Thứ 5</th><th>Thứ 6</th><th>Thứ 7</th>
+                </tr>
+                <tr><td>1</td><td>HĐTN</td><td>Tin</td><td>Văn</td><td>Toán</td><td>KTPL</td><td>Địa</td><tr>
+                <tr><td>2</td><td>GDLSĐP</td><td>Tin</td><td>Văn</td><td>Toán</td><td>KTPL</td><td>Địa</td></tr>
+                <tr class="ra-choi"><td colspan="7">RA CHƠI</td></tr>
+                <tr><td>3</td><td>Sử</td><td>Anh</td><td>Thể dục</td><td>Anh</td><td>Sử</td><td>Văn</td></tr>
+                <tr><td>4</td><td>Hóa</td><td>Toán HT</td><td>Toán</td><td>Anh</td><td>Văn HT</td><td>Thể dục</td>
+                <tr><td>5</td><td>Hóa học</td><td>Toán HT</td><td>Toán</td><td>Văn</td><td>Văn HT</td><td>HĐTN-HN</td>        
+<style>.header-tet {
+    text-align: center;
+    padding: 30px 0;
+}
+
+.header-top {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.my-name {
+    font-family: 'Playfair Display', serif; /* Bạn có thể đổi lại Dancing Script nếu muốn dẻo hơn */
+    font-size: 3.5rem;
+    color: #b71c1c;
+    margin: 0;
+    font-weight: 900;
+}
+
+/* Hiệu ứng Bao lì xì nhún nhảy */
+.emoji-luck {
+    font-size: 2.8rem;
+    display: inline-block;
+    animation: lucky-jump 2s ease-in-out infinite;
+}
+
+.header-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.slogan {
+    font-weight: bold;
+    color: #b71c1c;
+    letter-spacing: 4px;
+    margin: 0;
+    font-size: 1rem;
+}
+
+.flower {
+    font-size: 1.2rem;
+    animation: petal-fade 1.5s alternate infinite;
+}
+
+/* Hiệu ứng nhảy cho bao lì xì */
+@keyframes lucky-jump {
+    0%, 100% { transform: translateY(0) rotate(0); }
+    50% { transform: translateY(-15px) rotate(10deg); }
+}
+
+/* Hiệu ứng mờ ảo cho hoa mai */
+@keyframes petal-fade {
+    from { opacity: 0.4; transform: scale(0.8); }
+    to { opacity: 1; transform: scale(1.1); }
+}</style>            
